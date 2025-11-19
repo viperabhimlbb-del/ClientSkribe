@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ClientScribe",
+  "description": "A minimal, AI-enhanced customer notes application. Automatically organize unstructured text into structured customer records using Gemini.",
+  "requestFramePermissions": []
+}
